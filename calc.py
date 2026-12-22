@@ -11,3 +11,7 @@ def calc(a: float, b: float, op: str) -> float | str:
         return a / b
     else:
         return "Неизвестная операция"
+
+
+if __name__ == "__main__":
+    print(calc(10, 0, "/"))
